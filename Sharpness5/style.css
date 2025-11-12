@@ -1,0 +1,39 @@
+body {
+  background: #86c02f;
+}
+
+.wing_left {
+  
+}
+
+.star-fav {
+  position: relative;
+  width: 0;
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 70px solid #f2c72c;
+  margin-top: 80px;
+  transform: rotate(35deg);
+}
+
+.star-fav:before,
+.star-fav:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100px;
+  width: 0;
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 70px solid #f2c820;
+}
+
+.star-fav:before {
+  transform: rotate(71deg);
+}
+
+.star-fav:after {
+  transform: rotate(-71deg);
+}

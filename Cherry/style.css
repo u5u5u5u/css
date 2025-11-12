@@ -1,0 +1,102 @@
+.node {
+  position: absolute;
+  top: -2px;
+  left: 170px;
+  width: 20px;
+  height: 10px;
+  border-radius: 50px 0px;
+  background: -moz-linear-gradient(to top right, #4fab5f 20%, #1e4f1d);
+  background: -webkit-linear-gradient(to top right, #4fab5f 20%, #1e4f1d);
+  background: linear-gradient(to top right, #4fab5f 20%, #1e4f1d);
+}
+
+.stem {
+  position: relative;
+  top: 17px;
+  left: 5px;
+  width: 230px;
+  height: 100px;
+  border: solid 5px #4fab5f;
+  border-color: #4fab5f transparent transparent transparent;
+  border-radius: 50%/100px 100px 0 0;
+  transform: rotate(-45deg);
+
+  .stem-shadow {
+    position: relative;
+    left: -2px;
+    width: 230px;
+    height: 100px;
+    border: solid 2px #000;
+    border-color: #000 transparent transparent transparent;
+    border-radius: 50%/100px 100px 0 0;
+    -ms-filter: blur(2px);
+    filter: blur(2px);
+  }
+}
+
+.stem-root {
+  position: relative;
+  top: 6px;
+  left: 44px;
+  width: 10px;
+  height: 5px;
+  border-radius: 50% 50%;
+  background: #4fab5f;
+  box-shadow: -1px -1px 1px rgba(92, 1, 0, 0.7) inset;
+}
+
+.stem-root {
+  position: relative;
+  top: 6px;
+  left: 44px;
+  width: 10px;
+  height: 5px;
+  border-radius: 50% 50%;
+  background: #4fab5f;
+}
+
+.fruit {
+  width: 100px;
+  height: 100px;
+  background: -moz-radial-gradient(
+    circle at 70px 60px,
+    #ff9175 3%,
+    #c90300,
+    #5c0100
+  );
+  background: -webkit-radial-gradient(
+    circle at 70px 60px,
+    #ff9175 3%,
+    #c90300,
+    #5c0100
+  );
+  background: radial-gradient(
+    circle at 70px 60px,
+    #ff9175 3%,
+    #c90300,
+    #5c0100
+  );
+  border-radius: 50% 50% 60% 60%/50% 50% 70% 60%;
+
+  .highlight {
+    position: relative;
+    top: 5px;
+    left: 25px;
+    width: 30px;
+    height: 20px;
+    border-radius: 50% 50%;
+    background: #fff;
+    filter: blur(5px);
+  }
+
+  .fruit-shadow {
+    position: relative;
+    top: -15px;
+    left: 35px;
+    width: 30px;
+    height: 10px;
+    border-radius: 50% 50%;
+    background: #5c0100;
+    filter: blur(5px);
+  }
+}

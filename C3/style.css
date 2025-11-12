@@ -1,0 +1,136 @@
+.logo {
+  position: relative;
+  background: black;
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 285px;
+    height: 285px;
+    border: solid 4px #fefefe;
+    border-radius: 50%;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 45px;
+    left: 45px;
+    width: 205px;
+    height: 205px;
+    border: solid 4px #fefefe;
+    border-radius: 50%;
+  }
+
+  .c3 {
+    .c {
+      position: absolute;
+      top: 85px;
+      left: 58px;
+      width: 100px;
+      height: 130px;
+      background: #fefefe;
+      border-radius: 50% 0 0 50%;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 32px;
+        right: 0;
+        width: 60px;
+        height: 65px;
+        background: black;
+        border-radius: 20% 0 0 20%/50% 0 0 50%;
+      }
+    }
+
+    .three {
+      .three-top {
+        position: absolute;
+        top: 85px;
+        left: 168px;
+        width: 60px;
+        height: 40px;
+        background: #fefefe;
+        border-radius: 0 30% 20% 0/0 50% 20% 0;
+
+        &::before {
+          content: "";
+          position: absolute;
+          top: 17px;
+          left: 0;
+          width: 39px;
+          height: 13px;
+          background: black;
+          border-radius: 0 10% 10% 0/0 50% 50% 0;
+        }
+
+        &::after {
+          content: "";
+          position: absolute;
+          top: 30px;
+          left: 0;
+          width: 10px;
+          height: 50px;
+          background: black;
+          border-radius: 0 10% 10% 0/0 50% 50% 0;
+        }
+      }
+
+      .three-bottom {
+        position: absolute;
+        top: 124px;
+        left: 168px;
+        z-index: 1;
+        width: 60px;
+        height: 40px;
+        background: #fefefe;
+        border-radius: 0 20% 30% 0/0 20% 50% 0;
+
+        &::before {
+          content: "";
+          position: absolute;
+          top: 9px;
+          left: 0;
+          width: 39px;
+          height: 13px;
+          background: black;
+          border-radius: 0 10% 10% 0/0 50% 50% 0;
+        }
+
+        &::after {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: 0;
+          z-index: 2;
+          width: 10px;
+          height: 22px;
+          background: black;
+          border-radius: 0 10% 10% 0/0 50% 50% 0;
+        }
+      }
+    }
+
+    .triangle {
+      position: absolute;
+      top: 178px;
+      left: 167px;
+      width: 55px;
+      height: 45px;
+      background: #fcff3a;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+    }
+  }
+
+  svg {
+    transform-box: fill-box;
+    transform-origin: center;
+    transform: rotate(190deg);
+  }
+}

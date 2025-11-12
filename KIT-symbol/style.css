@@ -1,0 +1,55 @@
+.symbol {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.A {
+  position: absolute;
+  top: 40%;
+  left: 35%;
+  z-index: 2;
+  width: 100px;
+  height: 100px;
+  background-color: #3db8eb;
+  clip-path: polygon(
+    10% 100%,
+    40% 0%,
+    60% 0%,
+    90% 100%,
+    65% 100%,
+    50% 60%,
+    35% 100%
+  );
+}
+
+.V {
+  position: absolute;
+  top: 47%;
+  left: 35%;
+  z-index: 1;
+  width: 100px;
+  height: 100px;
+  background-color: #aacc02;
+  clip-path: polygon(
+    10% 0%,
+    35% 0%,
+    50% 40%,
+    65% 0%,
+    90% 0%,
+    60% 100%,
+    40% 100%
+  );
+}
+
+.K {
+  position: absolute;
+  top: 39%;
+  left: 38%;
+  width: 150px;
+  height: 170px;
+  background-color: #e25e9d;
+  clip-path: polygon(30% 50%, 100% 0%, 100% 25%, 65% 50%, 100% 75%, 100% 100%);
+}
